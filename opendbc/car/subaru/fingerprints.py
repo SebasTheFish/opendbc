@@ -78,12 +78,14 @@ FW_VERSIONS = {
       b'\xe2"ap\x07',
       b'\xe2"aq\x07',
       b'\xe2,\xa0@\x07',
+      b'\xe2,\xa0p\x07',
     ],
     (Ecu.transmission, 0x7e1, None): [
       b'\xa5\xf6\x05@\x00',
       b'\xa5\xfe\xc7@\x00',
       b'\xa7\xf6\x04@\x00',
       b'\xa7\xfe\xc4@\x00',
+      b'\xa7\xfe\xc6@\x00',
     ],
   },
   CAR.SUBARU_IMPREZA: {
